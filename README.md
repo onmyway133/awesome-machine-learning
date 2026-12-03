@@ -93,6 +93,7 @@ This will curates things mostly related to Core ML, and Swift. There are related
  - [trainer-mac](https://github.com/mortenjust/trainer-mac) Trains a model, then generates a complete Xcode project that uses it - no code necessary
  - [GestureAI-CoreML-iOS](https://github.com/akimach/GestureAI-CoreML-iOS) Hand-gesture recognition on iOS app using CoreML
  - [visual-recognition-coreml](https://github.com/watson-developer-cloud/visual-recognition-coreml) Classify images offline using Watson Visual Recognition and Core ML
+ - [CodePad](https://github.com/Himanshu8881212/codepad) macOS menu bar app that drives terminal coding agents from a game controller, with push-to-talk speech recognition from a Core ML port of NVIDIA Parakeet running on the Neural Engine
  
 ## TensorFlow
 
