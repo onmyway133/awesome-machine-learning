@@ -188,6 +188,7 @@ This will curates things mostly related to Core ML, and Swift. There are related
 ### Blogs
 
 - [Fritz Heartbeat](https://heartbeat.fritz.ai/) :star:
+- [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English + Chinese) deep-reading notes for 131 landmark AI and ML papers (1958-2026), covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives.
 
 ### Create ML
 
