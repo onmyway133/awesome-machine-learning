@@ -293,6 +293,7 @@ This will curates things mostly related to Core ML, and Swift. There are related
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) Local audio AI SDK for Apple platforms with ASR, speaker diarization, VAD, and TTS optimized for Apple Neural Engine
 - [Voz](https://desertant.com/models/voz/) On-device speech recognition for iOS and macOS with word timestamps, running on the Neural Engine
 - [Plainsay](https://github.com/conrader/plainsay) MIT-licensed native Swift/AppKit + SwiftUI macOS menu bar dictation app for Apple silicon (macOS 14+) running on-device speech-to-text via WhisperKit or NVIDIA Parakeet v3 (FluidAudio) on the Neural Engine
+- [SpeechLanes](https://github.com/ivan-magda/swift-speech-lanes) On-device speech-to-text for audio in several languages, built on Apple's SpeechAnalyzer
 
 ### Speech Synthesizer
 
