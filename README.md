@@ -218,6 +218,7 @@ This will curates things mostly related to Core ML, and Swift. There are related
 - [MetalImageRecognition: Performing Image Recognition](https://developer.apple.com/library/content/samplecode/MetalImageRecognition/Introduction/Intro.html)
 - [Apple’s deep learning frameworks: BNNS vs. Metal CNN](http://machinethink.net/blog/apple-deep-learning-bnns-versus-metal-cnn/)
 - [Forge](https://github.com/hollance/Forge) A neural network toolkit for Metal
+- [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) Local LLM inference server for Apple Silicon, built on MLX and Metal, with OpenAI- and Anthropic-compatible APIs
 
 ### GamePlayKit
 
