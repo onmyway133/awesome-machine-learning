@@ -297,6 +297,7 @@ This will curates things mostly related to Core ML, and Swift. There are related
 - [Plainsay](https://github.com/conrader/plainsay) MIT-licensed native Swift/AppKit + SwiftUI macOS menu bar dictation app for Apple silicon (macOS 14+) running on-device speech-to-text via WhisperKit or NVIDIA Parakeet v3 (FluidAudio) on the Neural Engine
 - [SpeechLanes](https://github.com/ivan-magda/swift-speech-lanes) On-device speech-to-text for audio in several languages, built on Apple's SpeechAnalyzer
 - [Cue by Sophon](https://heycue.io) On-device Gemma-powered voice dictation and bot-free meeting transcription app for macOS and Windows (featured in [Google DeepMind's Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/))
+- [VoiceComposer](https://github.com/ivan-magda/swift-voice-composer) Message composer with on-device dictation, built on SpeechAnalyzer, with proofreading by Foundation Models
 
 ### Speech Synthesizer
 
